@@ -30,13 +30,6 @@ Always free for open source!
 
 -----------------------------------------------------------------------------------------------------------
 
-## Pulse by Codacy
-Pulse is a new product that gives you high-level visibility of your organization's performance and the quality of your Engineering practices. Track your DORA metrics (deployment frequency, lead time for changes, mean time to recover and change failure rate) to guide your team to full engineering performance. Integrates with GitHub and Jira.
-
-**[Try Pulse here](https://www.pulse.codacy.com/).**
-
------------------------------------------------------------------------------------------------------------
-
 ## Documentation
 
 Check out Codacy 📘 docs [here](https://docs.codacy.com/getting-started/codacy-quickstart/) for a quick setup guide, see supported languages and tools, and learn more about Codacy.
